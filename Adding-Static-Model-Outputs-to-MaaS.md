@@ -1,5 +1,4 @@
-# Adding Static Model Outputs to MaaS
-This post describes how to a new “static” model to MaaS. This is just a model that we do not execute. Instead, we obtain its output, normalize it, store it, and allow a user to query for it through the /run_model endpoint.
+This page describes how to a new “static” model to MaaS. This is just a model that we do not execute. Instead, we obtain its output, normalize it, store it, and allow a user to query for it through the /run_model endpoint.
 
 There are currently two “models” that have static outputs:
 
